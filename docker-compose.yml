@@ -1,0 +1,13 @@
+services:
+  portfolio:
+    image: ghcr.io/niels-linden/portfolio-website:latest
+    container_name: portfolio-website
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
