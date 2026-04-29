@@ -1,21 +1,21 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CloudArrowUp, Code, UsersThree } from '@phosphor-icons/react';
+import { CloudArrowUpIcon, CodeIcon, UsersThreeIcon } from '@phosphor-icons/react';
 
 const Specialties: React.FC = () => {
   const items = [
     {
-      icon: <CloudArrowUp size={40} />,
+      icon: <CloudArrowUpIcon size={40} />,
       title: 'Systeembeheer & Cloud',
       text: 'Ervaring met Docker-omgevingen, platformbeheer en DevOps-ondersteuning. Sterk in het borgen van systeemstabiliteit en performance.'
     },
     {
-      icon: <Code size={40} />,
+      icon: <CodeIcon size={40} />,
       title: 'Functional Analysis & Logic',
       text: 'Gevorderd in PHP/Laravel (SQL) en in staat om complexe code te vertalen naar functionele workflows en heldere documentatie.'
     },
     {
-      icon: <UsersThree size={40} />,
+      icon: <UsersThreeIcon size={40} />,
       title: 'Proces & Coaching',
       text: 'Gecertificeerd Scrum Master (PSM I) met een scherp oog voor structuur, transparantie en verbinding binnen technische teams.'
     }

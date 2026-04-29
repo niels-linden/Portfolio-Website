@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle } from '@phosphor-icons/react';
+import { CheckCircleIcon } from '@phosphor-icons/react';
 
 const Values: React.FC = () => {
   const values = [
@@ -46,7 +46,7 @@ const Values: React.FC = () => {
         style={{ marginTop: '40px', textAlign: 'center', color: 'var(--text-secondary)' }}
       >
         <p style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>
-          <CheckCircle size={24} color="var(--accent-secondary)" weight="fill" /> 
+          <CheckCircleIcon size={24} color="var(--accent-secondary)" weight="fill" /> 
           Geregistreerd in het doelgroepregister (Inclusief Werkgeverschap)
         </p>
       </motion.div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { HardDrives, Network, ShieldCheck, ArrowsCounterClockwise, Code, CloudArrowUp } from '@phosphor-icons/react';
+import { HardDrivesIcon, NetworkIcon, ShieldCheckIcon, CodeIcon, ArrowsCounterClockwiseIcon, CloudArrowUpIcon } from '@phosphor-icons/react';
 
 // Project Images
 import gaggiuinoWip from '../assets/projects/gaggiuino-internals-wip.jpg';
@@ -17,17 +17,17 @@ const Projects: React.FC = () => {
       description: 'Als Software Developer met een groeiende passie voor Cloud en Infrastructuur, gebruik ik mijn Home Lab als een gecontroleerde testomgeving. Hier ligt de focus op het creëren van een schaalbare, veilige en 24/7 beschikbare architectuur.',
       details: [
         {
-          icon: <HardDrives size={28} color="var(--accent-primary)" />,
+          icon: <HardDrivesIcon size={28} color="var(--accent-primary)" />,
           label: 'De Stack',
           text: "Opgebouwd op Proxmox VE. De core bestaat uit een Home Assistant VM, aangevuld met LXC-containers voor de Arr-stack, Immich en een dedicated Docker-omgeving voor projecthosting."
         },
         {
-          icon: <Network size={28} color="var(--accent-primary)" />,
+          icon: <NetworkIcon size={28} color="var(--accent-primary)" />,
           label: 'Architectuur & Netwerk',
           text: "Beheerd via een UniFi Controller voor VLAN-segmentatie. Services zijn veilig ontsloten via een Reverse Proxy en Cloudflare DNS voor robuuste externe bereikbaarheid."
         },
         {
-          icon: <ShieldCheck size={28} color="var(--accent-primary)" />,
+          icon: <ShieldCheckIcon size={28} color="var(--accent-primary)" />,
           label: 'Beheer & Monitoring',
           text: "Implementatie van de 3-2-1-1-0 backup-regel via PBS en 24/7 service-monitoring middels Uptime Kuma. Dit garandeert een herstelbare omgeving met directe notificaties bij downtime."
         }
@@ -41,17 +41,17 @@ const Projects: React.FC = () => {
       description: 'Dit project is de ultieme verbinding tussen hardware-modificaties en software-aansturing. Door een microcontroller te integreren in een espressomachine, heb ik volledige controle gekregen over druk en temperatuur.',
       details: [
         {
-          icon: <Code size={28} color="var(--accent-secondary)" />,
+          icon: <CodeIcon size={28} color="var(--accent-secondary)" />,
           label: 'De Oplossing',
           text: "Integratie van een ESP32 microcontroller om druk (pressure profiling) en temperatuur via PID-controllers in C++ aan te sturen. Dit brengt enterprise-level precisie naar een standaard machine."
         },
         {
-          icon: <ArrowsCounterClockwise size={28} color="var(--accent-secondary)" />,
+          icon: <ArrowsCounterClockwiseIcon size={28} color="var(--accent-secondary)" />,
           label: 'Mijn Rol',
           text: "Van het solderen van de PCB en het installeren van druksensoren tot het finetunen van softwareparameters. Ik heb de volledige build zelf uitgevoerd en geconfigureerd voor een stabiele gebruikerservaring."
         },
         {
-          icon: <CloudArrowUp size={28} color="var(--accent-secondary)" />,
+          icon: <CloudArrowUpIcon size={28} color="var(--accent-secondary)" />,
           label: 'Data-gedreven Koffie',
           text: "Geen shot gaat verloren. Elke espresso wordt automatisch geüpload naar SEProfiler, waardoor ik extracties kan analyseren en herhalen met data-gedreven precisie."
         }
