@@ -16,7 +16,7 @@ const Contact: React.FC = () => {
         <p style={{ marginBottom: '30px', color: 'var(--text-secondary)' }}>
           Benieuwd naar wat ik voor jouw team of project kan betekenen?
         </p>
-        <a href="mailto:placeholder@example.com" className="btn btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: '10px' }}>
+        <a href="https://www.linkedin.com/in/niels-van-der-linden-45b538222/" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: '10px' }}>
           <EnvelopeIcon size={20} weight="bold" />
           Stuur een Bericht
         </a>
