@@ -7,6 +7,7 @@ import Experience from './components/Experience';
 import Values from './components/Values';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import Projects from './components/Projects';
 
 const App: React.FC = () => {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
@@ -49,6 +50,7 @@ const App: React.FC = () => {
         <About />
         <Specialties />
         <Experience />
+        <Projects />
         <Values />
         <Contact />
       </main>

@@ -259,6 +259,31 @@ nav.scrolled {
   box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
 }
 
+/* Projects & Details */
+.project-main-card {
+  transition: border-color 0.4s ease;
+}
+
+.project-main-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.project-detail h4 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+}
+
+.tag {
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.tag:hover {
+  background: var(--accent-primary) !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .hero h1 { font-size: 3rem; }

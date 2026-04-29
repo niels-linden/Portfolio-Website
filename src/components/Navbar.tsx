@@ -9,7 +9,7 @@ const Navbar: React.FC = () => {
       setScrolled(window.scrollY > 50);
 
       // Active section sensing
-      const sections = ['about', 'specialismen', 'ervaring', 'omgeving', 'contact'];
+      const sections = ['about', 'specialismen', 'ervaring', 'projects', 'omgeving', 'contact'];
       for (const section of sections) {
         const element = document.getElementById(section);
         if (element) {
@@ -30,6 +30,7 @@ const Navbar: React.FC = () => {
     { name: 'Over Mij', href: '#about' },
     { name: 'Specialismen', href: '#specialismen' },
     { name: 'Ervaring', href: '#ervaring' },
+    { name: 'Projecten', href: '#projects' },
     { name: 'Visie', href: '#omgeving' },
   ];
 

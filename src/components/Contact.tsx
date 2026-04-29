@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { LinkedinLogo, GithubLogo, Envelope } from '@phosphor-icons/react';
+import { EnvelopeIcon, GithubLogoIcon, LinkedinLogoIcon } from '@phosphor-icons/react';
 
 const Contact: React.FC = () => {
   return (
@@ -17,15 +17,15 @@ const Contact: React.FC = () => {
           Benieuwd naar wat ik voor jouw team of project kan betekenen?
         </p>
         <a href="mailto:placeholder@example.com" className="btn btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: '10px' }}>
-          <Envelope size={20} weight="bold" />
+          <EnvelopeIcon size={20} weight="bold" />
           Stuur een Bericht
         </a>
         <div style={{ marginTop: '40px', display: 'flex', justifyContent: 'center', gap: '20px' }}>
-          <a href="#" className="glass social-btn">
-            <LinkedinLogo size={28} />
+          <a href="https://www.linkedin.com/in/niels-van-der-linden-45b538222/" target="_blank" rel="noopener noreferrer" className="glass social-btn">
+            <LinkedinLogoIcon size={28} />
           </a>
-          <a href="#" className="glass social-btn">
-            <GithubLogo size={28} />
+          <a href="https://github.com/niels-linden" target="_blank" rel="noopener noreferrer" className="glass social-btn">
+            <GithubLogoIcon size={28} />
           </a>
         </div>
       </motion.div>
