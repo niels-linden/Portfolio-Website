@@ -2,8 +2,6 @@
 
 A premium, modern portfolio website built with React, TypeScript, and Vite. This site serves as a professional showcase for my expertise in **System Administration, DevOps, and Functional Analysis**, while highlighting my commitment to structure, stability, and inclusive work environments.
 
-![Design Preview](https://via.placeholder.com/1200x600/111/fff?text=Portfolio+Website+Preview)
-
 ## ✨ Features
 
 - **Professional Profile**: Highlighting core specialties in Cloud Administration, PHP/Laravel logic, and Scrum methodology (PSM I).
