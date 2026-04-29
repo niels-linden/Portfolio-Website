@@ -2,6 +2,12 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { HardDrives, Network, ShieldCheck, ArrowsCounterClockwise, Code, CloudArrowUp } from '@phosphor-icons/react';
 
+// Project Images
+import gaggiuinoWip from '../assets/projects/gaggiuino-internals-wip.jpg';
+import gaggiuinoInternals from '../assets/projects/gaggiuino-internals-finished.jpg';
+import gaggiuinoFinished from '../assets/projects/gaggiuino-finished.jpg';
+import gaggiuinoCoffee from '../assets/projects/gaggiuino-coffee.jpg';
+
 const Projects: React.FC = () => {
   const projects = [
     {
@@ -94,16 +100,16 @@ const Projects: React.FC = () => {
           {project.id === 'gaggiuino' && (
             <div className="project-gallery" style={{ marginTop: '30px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '15px' }}>
               <motion.div whileHover={{ scale: 1.05 }} className="gallery-item glass" style={{ height: '200px', overflow: 'hidden', borderRadius: '10px' }}>
-                <img src="/assets/projects/gaggiuino-internals-wip.jpg" alt="Gaggiuino WIP" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={gaggiuinoWip} alt="Gaggiuino WIP" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </motion.div>
               <motion.div whileHover={{ scale: 1.05 }} className="gallery-item glass" style={{ height: '200px', overflow: 'hidden', borderRadius: '10px' }}>
-                <img src="/assets/projects/gaggiuino-internals-finished.jpg" alt="Gaggiuino Internals" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={gaggiuinoInternals} alt="Gaggiuino Internals" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </motion.div>
               <motion.div whileHover={{ scale: 1.05 }} className="gallery-item glass" style={{ height: '200px', overflow: 'hidden', borderRadius: '10px' }}>
-                <img src="/assets/projects/gaggiuino-finished.jpg" alt="Gaggiuino Finished" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={gaggiuinoFinished} alt="Gaggiuino Finished" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </motion.div>
               <motion.div whileHover={{ scale: 1.05 }} className="gallery-item glass" style={{ height: '200px', overflow: 'hidden', borderRadius: '10px' }}>
-                <img src="/assets/projects/gaggiuino-coffee.jpg" alt="Gaggiuino Result" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={gaggiuinoCoffee} alt="Gaggiuino Result" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </motion.div>
             </div>
           )}
