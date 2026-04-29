@@ -53,6 +53,12 @@ jobs:
           curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
           sudo dpkg -i cloudflared.deb
 
+      - name: Diagnose Cloudflare Access
+        run: |
+          curl -v -I -H "CF-Access-Client-Id: ${{ secrets.CF_ACCESS_CLIENT_ID }}" \
+                     -H "CF-Access-Client-Secret: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}" \
+                     https://${{ secrets.SSH_HOST }}
+
       - name: Execute remote SSH commands via Tunnel
         env:
           CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
@@ -63,10 +69,6 @@ jobs:
           mkdir -p ~/.ssh
           echo "${{ secrets.SSH_KEY }}" > ~/.ssh/id_rsa
           chmod 600 ~/.ssh/id_rsa
-          
-          # Exporteer variabelen voor cloudflared
-          export CF_ACCESS_CLIENT_ID
-          export CF_ACCESS_CLIENT_SECRET
           
           # Kopieer docker-compose.yml naar de server met expliciete credentials
           scp -v -o StrictHostKeyChecking=no \
